@@ -26,9 +26,9 @@ The code is private. The [portfolio](https://mrjaggu.github.io/about_me/#systems
 
 ## Recent writing
 
-- [Agent Governance & Control: The Real Bottleneck in Agentic AI's Next Phase](https://medium.com/@jangidajay271/agent-governance-control-the-real-bottleneck-in-agentic-ais-next-phase-7319818a0cf1)
-- [Sovereign AI: Why "Where Your Model Runs" Became a Boardroom Question](https://medium.com/@jangidajay271/sovereign-ai-why-where-your-model-runs-became-a-boardroom-question-c87080f33997)
-- [Under the Hood: What Actually Made an AI-Powered IR System Work](https://medium.com/@jangidajay271/under-the-hood-what-actually-made-an-ai-powered-ir-system-work-part-2-of-2-ab371ff9b2f5)
+- [AI Agent Memory: What to Remember, What to Forget, and What Never to Store](https://medium.com/@jangidajay271/ai-agent-memory-what-to-remember-what-to-forget-and-what-never-to-store-cf3006fe4efd)
+- [Agentic RAG, Explained: Let the AI Agent Choose How to Retrieve](https://medium.com/@jangidajay271/agentic-rag-explained-let-the-ai-agent-choose-how-to-retrieve-c8850c225679)
+- [Why Banks Can't Deploy AI Agents Like Startups](https://medium.com/@jangidajay271/why-banks-cant-deploy-ai-agents-like-startups-adfc0aec0c38)
 
 ## Stack
 

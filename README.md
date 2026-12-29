@@ -20,7 +20,7 @@ The code is private. The [portfolio](https://mrjaggu.github.io/about_me/#systems
 
 | Project | What it does | Proof |
 |---|---|---|
-| **[IR-Agentic-Scanner](https://github.com/Mrjaggu/IR-Agentic-Scanner)**<br>[Live demo](https://ir-agentic-scanner.vercel.app/) | LangGraph agents that forecast what analysts will ask on a bank's earnings call, with cited evidence from past transcripts | Walk-forward backtest over 15 quarters: 59% topic recall, 0.45 F1. Covers three banks |
+| **[IR-Agentic-Scanner](https://github.com/Mrjaggu/IR-Agentic-Scanner)**<br>[Live demo](https://ir-agentic-scanner.vercel.app/) | LangGraph agents that forecast what analysts will ask on a bank's earnings call, with cited evidence from past transcripts | Walk-forward backtest over 17 Axis Bank quarters: 81% topic recall, against 77% for a most-asked-topics baseline. Covers three banks |
 | **[Agentic AI Architect](https://github.com/Mrjaggu/agentic-ai-architect-learning)**<br>[Read it](https://mrjaggu.github.io/agentic-ai-architect-learning/) | A free course on designing, securing and evaluating enterprise agent platforms | 43 chapters, plus a [banking agent](https://github.com/Mrjaggu/agentic-ai-architect-learning/tree/main/bank-agent) you build and test. Its revised router passes 39 of 41 synthetic cases, up from 25 |
 | **[The RAG Architect's Handbook](https://github.com/Mrjaggu/RAG-learning)**<br>[Read it](https://mrjaggu.github.io/RAG-learning/) | Retrieval-augmented generation from first principles to production | 28 lessons, including a production case study on AWS |
 

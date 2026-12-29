@@ -1,164 +1,41 @@
-# Hi there 👋 I'm Ajay Jangid
+# Ajay Jangid
 
-### 🚀 AI Architect | GenAI | Agentic AI | Enterprise AI Systems
+**AI Architect · AVP, AI & GenAI Engineering at Axis Bank · Mumbai**
 
-Welcome to my GitHub profile! 👋
+I design and ship production AI for banking: voice analytics, retrieval and agents, running on self-hosted GPUs inside an air-gapped network. I have been putting machine learning into production since 2018.
 
-I'm passionate about building **intelligent, scalable AI systems** that solve real-world enterprise problems.
+[Portfolio](https://mrjaggu.github.io/about_me/) · [LinkedIn](https://www.linkedin.com/in/ajayjangid21/) · [Medium](https://medium.com/@jangidajay271) · [Email](mailto:jangidajay271@gmail.com)
 
-With **7+ years of experience** across Artificial Intelligence, Machine Learning, NLP, Search, and Information Retrieval, I currently work from an **architecture and solution design perspective**, focusing on the next generation of **Generative AI and Agentic AI systems**.
+## In production
 
----
+**Call Analytics Intelligence Platform, Axis Bank.** Turns every contact-centre call into intent, sentiment, compliance flags and a 20-parameter quality score.
 
-## 🧠 What I'm Working On
+- **Scale:** 1.2M+ calls a month, 18,000+ agents, 60K+ inference requests a day, 99.9% SLA
+- **Architecture:** a config-driven router puts self-hosted and API models behind one interface, with fallback chains for both speech and LLMs
+- **Quality gate:** scoring changes ship only after a Cohen's κ check against human auditors
 
-🔭 **Enterprise GenAI & Agentic AI Systems**
+The code is private. The [portfolio](https://mrjaggu.github.io/about_me/#systems) walks through the design.
 
-Currently exploring and building around:
+## Open source
 
-* 🤖 Agentic AI & Multi-Agent Systems
-* 🧠 Large Language Models (LLMs)
-* 📚 Retrieval-Augmented Generation (RAG)
-* 🔎 Search, Ranking & Information Retrieval
-* 🕸️ Knowledge Graphs & Graph-based AI
-* 🔌 Model Context Protocol (MCP)
-* 🏗️ AI Architecture & Agent Design Patterns
-* 📊 LLM Observability, Evaluation & Monitoring
-* 🛠️ Production-grade AI Systems & Agent Harnesses
+| Project | What it does | Proof |
+|---|---|---|
+| **[IR-Agentic-Scanner](https://github.com/Mrjaggu/IR-Agentic-Scanner)**<br>[Live demo](https://ir-agentic-scanner.vercel.app/) | LangGraph agents that forecast what analysts will ask on a bank's earnings call, with cited evidence from past transcripts | Walk-forward backtest over 15 quarters: 59% topic recall, 0.45 F1. Covers three banks |
+| **[Agentic AI Architect](https://github.com/Mrjaggu/agentic-ai-architect-learning)**<br>[Read it](https://mrjaggu.github.io/agentic-ai-architect-learning/) | A free course on designing, securing and evaluating enterprise agent platforms | 43 chapters, plus a [banking agent](https://github.com/Mrjaggu/agentic-ai-architect-learning/tree/main/bank-agent) you build and test. Its revised router passes 39 of 41 synthetic cases, up from 25 |
+| **[The RAG Architect's Handbook](https://github.com/Mrjaggu/RAG-learning)**<br>[Read it](https://mrjaggu.github.io/RAG-learning/) | Retrieval-augmented generation from first principles to production | 28 lessons, including a production case study on AWS |
 
----
+## Recent writing
 
-## ⚡ My AI Architecture Focus
+- [Agent Governance & Control: The Real Bottleneck in Agentic AI's Next Phase](https://medium.com/@jangidajay271/agent-governance-control-the-real-bottleneck-in-agentic-ais-next-phase-7319818a0cf1)
+- [Sovereign AI: Why "Where Your Model Runs" Became a Boardroom Question](https://medium.com/@jangidajay271/sovereign-ai-why-where-your-model-runs-became-a-boardroom-question-c87080f33997)
+- [Under the Hood: What Actually Made an AI-Powered IR System Work](https://medium.com/@jangidajay271/under-the-hood-what-actually-made-an-ai-powered-ir-system-work-part-2-of-2-ab371ff9b2f5)
 
-```text
-AI Architecture
-      │
-      ├── 🤖 Agentic AI
-      │      ├── Single Agent Systems
-      │      ├── Multi-Agent Systems
-      │      └── Agent Orchestration
-      │
-      ├── 🧠 Generative AI
-      │      ├── LLM Applications
-      │      ├── RAG
-      │      └── Fine-tuning
-      │
-      ├── 🔎 Retrieval & Knowledge
-      │      ├── Search
-      │      ├── Information Retrieval
-      │      ├── Knowledge Graphs
-      │      └── Vector Databases
-      │
-      └── 🏗️ Enterprise AI
-             ├── MCP & Tool Integration
-             ├── Observability
-             ├── Evaluation
-             └── Scalable AI Architecture
-```
+## Stack
 
----
+**Agents and retrieval:** LangGraph, CrewAI, LangChain, hybrid search, reranking, knowledge graphs<br>
+**Inference and speech:** vLLM, Triton, quantization, prefix caching, Whisper and Indic speech recognition<br>
+**Platform:** Python, FastAPI, PyTorch, Kubernetes, SageMaker, MLflow, Kafka
 
-## 🛠️ Areas of Expertise
+## Work with me
 
-### 🤖 Artificial Intelligence & Machine Learning
-
-* Generative AI & Large Language Models
-* Agentic AI
-* Transformers & NLP
-* Retrieval-Augmented Generation (RAG)
-* Information Retrieval & Search
-* Recommendation & Ranking Systems
-* Machine Learning & Deep Learning
-
-### 🏗️ AI Engineering & Architecture
-
-* AI Agent Architecture
-* Multi-Agent Orchestration
-* Model Context Protocol (MCP)
-* Vector Search & Embeddings
-* Knowledge Graphs & GraphRAG
-* LLM Evaluation
-* AI Observability
-* Enterprise AI Design Patterns
-* Production AI Systems
-
----
-
-## 🌱 Currently Learning & Building
-
-I'm continuously exploring how AI is evolving beyond traditional machine learning models and simple LLM applications.
-
-Current areas of deep exploration:
-
-* 🧩 Agent Harnesses
-* 🔄 Agent Memory & State Management
-* 🧠 Knowledge Representation
-* 🕸️ Knowledge Graphs & GraphRAG
-* 📊 LLM Evaluation Frameworks
-* 🔍 AI Observability
-* 🔌 Building MCP Servers
-* 🤖 Multi-Agent Architectures
-* 🏗️ Production-grade Agentic AI Systems
-
----
-
-## 👯 Let's Collaborate
-
-I'm interested in collaborating on projects involving:
-
-* 🤖 Agentic AI
-* 🧠 Generative AI
-* 📚 RAG & Knowledge Systems
-* 🔎 Search & Information Retrieval
-* 🕸️ Knowledge Graphs
-* 🔌 MCP Servers & AI Integrations
-* 📊 LLM Evaluation & Observability
-* 🏗️ Enterprise AI Architecture
-
----
-
-## 💬 Ask Me About
-
-* Artificial Intelligence
-* Generative AI
-* Agentic AI Architecture
-* RAG Systems
-* Search & Information Retrieval
-* Enterprise AI Systems
-* AI Solution Architecture
-
----
-
-## 📫 Let's Connect
-
-<a href="https://www.linkedin.com/in/ajayjangid21/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Ajay%20Jangid-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="https://medium.com/@jangidajay271" target="_blank">
-  <img src="https://img.shields.io/badge/Medium-Ajay%20Jangid-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
-</a>
-
-<a href="mailto:jangidajay271@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
----
-
-## 💭 My Philosophy
-
-> **AI is moving from models that simply generate answers to intelligent systems that can reason, retrieve information, use tools, collaborate, and take action.**
-
-I'm passionate about understanding and architecting these systems for **real-world, scalable enterprise applications**.
-
----
-
-### ⭐ Building the future of Enterprise AI — one intelligent system at a time.
-
----
-
-## 📊 GitHub Stats
-
-[![Ajay's GitHub stats](https://github-readme-stats.vercel.app/api?username=Mrjaggu\&show_icons=true\&theme=radical)](https://github.com/Mrjaggu)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mrjaggu\&layout=compact\&theme=radical)](https://github.com/Mrjaggu)
+I take on a small number of consulting and freelance projects in GenAI, RAG, agents and voice AI. [Book a call](https://topmate.io/ajay_jangid14/) or [email me](mailto:jangidajay271@gmail.com).
